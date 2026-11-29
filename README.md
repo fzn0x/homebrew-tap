@@ -3,6 +3,7 @@
 The [Homebrew](https://brew.sh) tap of [MixMusic](https://github.com/fzn0x/mixmusic), a free, open-source desktop player for Spotify and YouTube Music.
 It also has the command line of [Getman](https://github.com/fzn0x/getman), a local-first, open-source API client: see [Getman](#getman).
 And it has [FastEmu](https://github.com/fzn0x/FastEmu), which runs Java ME games, many at once in one window: see [FastEmu](#fastemu).
+And [Nether](https://github.com/fzn0x/nether), which keeps your notes as Markdown files in folders you own, with databases, and works offline: see [Nether](#nether).
 
 ## Install
 
@@ -67,3 +68,21 @@ xattr -dr com.apple.quarantine /Applications/FastEmu.app
 Update it with `brew upgrade --cask fastemu`, and remove it with `brew uninstall --cask fastemu`. Add `--zap` to remove its library, game saves and settings as well.
 
 `Casks/fastemu.rb` is written for each FastEmu release from [`packaging/homebrew/fastemu.rb.in`](https://github.com/fzn0x/FastEmu/blob/main/packaging/homebrew/fastemu.rb.in). Change the template there, not the cask here. Problems go to [FastEmu's issues](https://github.com/fzn0x/FastEmu/issues).
+
+## Nether
+
+```sh
+brew install --cask fzn0x/tap/nether
+```
+
+This installs Nether.app on macOS 12 Monterey and later, on Apple silicon and Intel.
+
+Nether isn't notarized by Apple yet, so macOS blocks it the first time you open it. Allow it once in System Settings › Privacy & Security › Open Anyway, or run:
+
+```sh
+xattr -dr com.apple.quarantine /Applications/Nether.app
+```
+
+Nether updates itself, asking first, and `brew upgrade --cask nether` updates it too. Remove it with `brew uninstall --cask nether`, and add `--zap` to remove its settings and caches as well. Your vaults are folders you chose, which stay.
+
+`Casks/nether.rb` is written for each Nether release from [`apps/desktop/packaging/homebrew/nether.rb.in`](https://github.com/fzn0x/nether/blob/main/apps/desktop/packaging/homebrew/nether.rb.in). Change the template there, not the cask here. Problems go to [Nether's issues](https://github.com/fzn0x/nether/issues).
