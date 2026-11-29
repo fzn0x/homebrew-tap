@@ -2,8 +2,8 @@
 # github.com/fzn0x/FastEmu, from packaging/homebrew/fastemu.rb.in: change
 # that, not this.
 cask "fastemu" do
-  version "0.1.1"
-  sha256 "fd63d2d9eb54ca8374798fa023846d2cdc404430bd3e32eafb68fc3661b68dac"
+  version "0.2.0"
+  sha256 "27e664c746eeb8baadd0a20cc58d690a43b2263b00c728fc46c67c87420ff407"
 
   url "https://github.com/fzn0x/FastEmu/releases/download/v#{version}/fastemu-#{version}-macos-universal.dmg"
   name "FastEmu"
