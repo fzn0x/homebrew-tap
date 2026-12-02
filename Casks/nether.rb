@@ -2,8 +2,8 @@
 # github.com/fzn0x/nether, from apps/desktop/packaging/homebrew/nether.rb.in:
 # change that, not this.
 cask "nether" do
-  version "0.2.1"
-  sha256 "0e26afb9e6367474c48bf19a472d82b12cb68e4fe9aad6dc115651552e55cb52"
+  version "0.3.0"
+  sha256 "14c782389d5868803a9f7370aabb80eedc25dfb1e3e2bbd86973facaa5acbaa2"
 
   url "https://github.com/fzn0x/nether/releases/download/v#{version}/nether-#{version}-macos-universal.dmg"
   name "Nether"
@@ -16,7 +16,7 @@ cask "nether" do
   end
 
   # No auto_updates, though Nether updates itself: `brew upgrade` updates
-  # it too (docs/adr/0091).
+  # it too.
   depends_on macos: :monterey
 
   app "Nether.app"
