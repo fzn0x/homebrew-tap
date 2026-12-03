@@ -1,8 +1,8 @@
 # Homebrew cask for the Getman desktop app, for the tap fzn0x/homebrew-tap
 # (Casks/getman-desktop.rb). Written for each release by packaging/render.mjs.
 cask "getman-desktop" do
-  version "0.4.0"
-  sha256 "7b62a324c203ff715fdd51137e0d2b45a4f8da0b32ce7dcaed6da6aeed1e16c1"
+  version "0.4.1"
+  sha256 "0c413704c0cd2e8f3d18b1e1b184a02e1f5335b6c81b09e27c00f663b2d33e2d"
 
   url "https://github.com/fzn0x/getman/releases/download/v#{version}/Getman-macos-universal.dmg"
   name "Getman"
