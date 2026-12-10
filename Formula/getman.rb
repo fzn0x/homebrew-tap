@@ -3,28 +3,28 @@
 class Getman < Formula
   desc "Open-source Postman alternative written in Rust"
   homepage "https://fzn0x.github.io/getman/"
-  version "0.4.1"
+  version "0.4.2"
   license any_of: ["MIT", "GPL-3.0-or-later"]
 
   on_macos do
     on_arm do
-      url "https://github.com/fzn0x/getman/releases/download/v0.4.1/getman-v0.4.1-aarch64-apple-darwin.tar.gz"
-      sha256 "1649dff5539b2dbc9a3d63fe3ea375f69d5b157d42e04c7e3894cb7966327274"
+      url "https://github.com/fzn0x/getman/releases/download/v0.4.2/getman-v0.4.2-aarch64-apple-darwin.tar.gz"
+      sha256 "cfc9d8ca97c67e0aedc6af2e931a0379ff8bf31a0a976aeed2ba4193ba539d5b"
     end
     on_intel do
-      url "https://github.com/fzn0x/getman/releases/download/v0.4.1/getman-v0.4.1-x86_64-apple-darwin.tar.gz"
-      sha256 "484c6e207ff085248f5d9b002012b4ef70538a93360032a542908a40b2b2f8eb"
+      url "https://github.com/fzn0x/getman/releases/download/v0.4.2/getman-v0.4.2-x86_64-apple-darwin.tar.gz"
+      sha256 "3057235b9fe7ccf2b1011fb13648a6492cb80eb1f06b819421bcb3d843750c63"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fzn0x/getman/releases/download/v0.4.1/getman-v0.4.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a7a8d49be9650c366ce18b7f5bd908a0b5b9dc1e8d24d537230a3eca3e372e57"
+      url "https://github.com/fzn0x/getman/releases/download/v0.4.2/getman-v0.4.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7ebfe5224a9bce49d00c0ba5d3b583be4dbce534e2e3309e98e0d2f6a2e1df69"
     end
     on_intel do
-      url "https://github.com/fzn0x/getman/releases/download/v0.4.1/getman-v0.4.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4b4bb69256755d8e62e44bb4e487d154d95efd7af6a47de32c6950a6b4fbd078"
+      url "https://github.com/fzn0x/getman/releases/download/v0.4.2/getman-v0.4.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "643f3bad8040fcd0febc4933584afa23096908ac0cffc0fac727caa0f0144366"
     end
   end
 
