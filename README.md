@@ -5,6 +5,29 @@ It also has the command line of [Getman](https://github.com/fzn0x/getman), a loc
 And it has [FastEmu](https://github.com/fzn0x/FastEmu), which runs Java ME games, many at once in one window: see [FastEmu](#fastemu).
 And [Nether](https://github.com/fzn0x/nether), which keeps your notes as Markdown files in folders you own, with databases, and works offline: see [Nether](#nether).
 
+## Homebrew tap trust
+
+Homebrew requires explicit trust for third-party packages. Installing by the fully qualified names shown below trusts only the named formula or cask.
+
+If you prefer short package names, first add the tap and trust only the items you intend to install. For example:
+
+```sh
+brew tap fzn0x/tap
+brew trust --cask fzn0x/tap/mixmusic
+brew install --cask mixmusic
+```
+
+The other available packages can be trusted individually as needed:
+
+| Package | Trust command |
+| --- | --- |
+| Getman CLI | `brew trust --formula fzn0x/tap/getman` |
+| Getman Desktop | `brew trust --cask fzn0x/tap/getman-desktop` |
+| FastEmu | `brew trust --cask fzn0x/tap/fastemu` |
+| Nether | `brew trust --cask fzn0x/tap/nether` |
+
+Trusting the entire tap is not required. See [Homebrew Tap Trust](https://docs.brew.sh/Tap-Trust).
+
 ## Install
 
 ```sh
