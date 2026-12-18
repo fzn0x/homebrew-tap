@@ -2,8 +2,8 @@
 # github.com/fzn0x/nether, from apps/desktop/packaging/homebrew/nether.rb.in:
 # change that, not this.
 cask "nether" do
-  version "0.3.0"
-  sha256 "14c782389d5868803a9f7370aabb80eedc25dfb1e3e2bbd86973facaa5acbaa2"
+  version "0.3.1"
+  sha256 "7b784a3ddefa93d8343f388e0aad8691da53cc3b64518786a17b93e9792cca5e"
 
   url "https://github.com/fzn0x/nether/releases/download/v#{version}/nether-#{version}-macos-universal.dmg"
   name "Nether"
