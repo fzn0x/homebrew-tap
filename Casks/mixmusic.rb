@@ -1,10 +1,10 @@
 # Written for each release by tools/cask of github.com/fzn0x/mixmusic, from
 # packaging/homebrew/mixmusic.rb.tmpl: change that, not this.
 cask "mixmusic" do
-  version "0.5.14"
-  sha256 "9f499d6b5619fcbda5926c8be3205c55b961e747f6ed3d7ec71b67326f9dd060"
+  version "0.5.15"
+  sha256 "d0aba348e12172765aa2578a0d8d2c1fb04e977ec505ecb04854c96fa0b649e6"
 
-  url "https://github.com/fzn0x/mixmusic/releases/download/v#{version}/mixmusic-#{version}-macos-universal.dmg"
+  url "https://github.com/fzn0x/mixmusic/releases/download/v#{version}/mixmusic-#{version}-macos13-universal.dmg"
   name "MixMusic"
   desc "Spotify and YouTube Music in one customizable player"
   homepage "https://fzn0x.github.io/mixmusic/"
@@ -16,7 +16,7 @@ cask "mixmusic" do
 
   # No auto_updates, though MixMusic updates itself: `brew upgrade` updates
   # it too.
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "MixMusic.app"
 
