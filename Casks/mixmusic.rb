@@ -1,8 +1,8 @@
 # Written for each release by tools/cask of github.com/fzn0x/mixmusic, from
 # packaging/homebrew/mixmusic.rb.tmpl: change that, not this.
 cask "mixmusic" do
-  version "0.5.15"
-  sha256 "d0aba348e12172765aa2578a0d8d2c1fb04e977ec505ecb04854c96fa0b649e6"
+  version "0.5.16"
+  sha256 "936785adef610e8e5c2bd5e6223d31fe65d4f8fd12fa26db4ca34c98cbe0006b"
 
   url "https://github.com/fzn0x/mixmusic/releases/download/v#{version}/mixmusic-#{version}-macos13-universal.dmg"
   name "MixMusic"
