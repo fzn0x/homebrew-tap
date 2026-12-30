@@ -1,12 +1,12 @@
 # Written for each release by tools/cask of github.com/fzn0x/mixmusic, from
 # packaging/homebrew/mixmusic.rb.tmpl: change that, not this.
 cask "mixmusic" do
-  version "0.5.16"
-  sha256 "936785adef610e8e5c2bd5e6223d31fe65d4f8fd12fa26db4ca34c98cbe0006b"
+  version "0.5.17"
+  sha256 "6a0d120296d7bc033e59b207bec5a6bf7b8d7bc6651ade33924c9ddfaba5ef79"
 
   url "https://github.com/fzn0x/mixmusic/releases/download/v#{version}/mixmusic-#{version}-macos13-universal.dmg"
   name "MixMusic"
-  desc "Spotify and YouTube Music in one customizable player"
+  desc "Spotify, YouTube Music, your own music and radio in one player"
   homepage "https://fzn0x.github.io/mixmusic/"
 
   livecheck do
